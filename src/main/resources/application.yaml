@@ -2,7 +2,7 @@ spring:
   application:
     name: ai-service
 openai:
-  api-key: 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
+  api-key: {{API_KEY}}
 
 #logging:
 #  level:
